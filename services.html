@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Local Pro | Services</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!--  Navbar -->
+  <header class="navbar">
+    <div class="logo">Local<span>Pro</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="btn-primary">Login / Sign Up</button>
+  </header>
+
+  <!--  Services Page Header -->
+  <section class="page-header">
+    <h1>Available Services</h1>
+    <p>Choose from our trusted professionals in your area.</p>
+  </section>
+
+  <!-- Filter Bar -->
+  <section class="filter-bar">
+    <div class="filter-container">
+      <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="plumber">Plumber</option>
+        <option value="electrician">Electrician</option>
+        <option value="painter">Painter</option>
+        <option value="labour">Labour</option>
+        <option value="cleaner">Cleaner</option>
+        <option value="carpenter">Carpenter</option>
+      </select>
+
+      <select id="ratingFilter">
+        <option value="all">Any Rating</option>
+        <option value="4">4★ & above</option>
+        <option value="4.5">4.5★ & above</option>
+      </select>
+
+      <select id="locationFilter">
+        <option value="all">All Locations</option>
+        <option value="Bhosari">Bhosari</option>
+        <option value="Pimpri">Pimpri</option>
+        <option value="Chinchwad">Chinchwad</option>
+        <option value="Nigdi">Nigdi</option>
+      </select>
+    </div>
+  </section>
+
+  <!--  Services Grid -->
+  <section class="service-list">
+    <div id="serviceGrid" class="service-grid">
+      <!-- Cards will be inserted dynamically -->
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Local Pro — Empowering Local Workers</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="js/services.js"></script>
+</body>
+</html>

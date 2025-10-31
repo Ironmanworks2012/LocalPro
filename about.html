@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | LocalPro</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #fefaf6;
+      color: #333;
+    }
+
+    header {
+      background-color: #f4a261;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header .logo {
+      font-size: 22px;
+      font-weight: 600;
+    }
+
+    header .logo span {
+      color: #264653;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+      font-weight: 500;
+    }
+
+    .about-section {
+      max-width: 1000px;
+      margin: 50px auto;
+      background-color: white;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .about-section h1 {
+      text-align: center;
+      color: #264653;
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .about-section p {
+      line-height: 1.8;
+      font-size: 16px;
+      margin-bottom: 20px;
+      text-align: justify;
+    }
+
+    .mission {
+      background-color: #f4a2611a;
+      border-left: 5px solid #2a9d8f;
+      padding: 20px;
+      margin-top: 30px;
+      border-radius: 6px;
+    }
+
+    .mission h2 {
+      color: #2a9d8f;
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .team-section {
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 30px;
+      margin-top: 20px;
+    }
+
+    .team-member {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+    }
+
+    .team-member img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      border: 3px solid #2a9d8f;
+    }
+
+    .team-member h3 {
+      color: #264653;
+      font-size: 18px;
+      margin-bottom: 5px;
+    }
+
+    .team-member p {
+      font-size: 14px;
+      color: #666;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #264653;
+      color: white;
+      padding: 15px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">Local<span>Pro</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="booking.html">Book</a>
+      <a href="about.html" class="active">About</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <section class="about-section">
+    <h1>About LocalPro</h1>
+    <h1>Every thing is wriiten fro demo later it would be edited</h1>
+    <p>
+      LocalPro was founded with a single mission — to bridge the gap between local skilled workers and the people who need them. 
+      We noticed that many talented individuals in our community — plumbers, electricians, painters, carpenters, and more — were struggling to find consistent work despite their expertise.
+    </p>
+
+    <p>
+      On the other hand, people often face difficulty finding reliable and verified workers nearby for small tasks. 
+      That’s where <strong>LocalPro</strong> steps in — a trusted digital platform where local workers connect directly with local clients. 
+      We bring opportunity, dignity, and digital visibility to every hardworking professional.
+    </p>
+
+    <div class="mission">
+      <h2>Our Mission</h2>
+      <p>
+        To empower local workers by giving them fair job opportunities through technology — 
+        reducing unemployment, increasing trust, and building stronger local communities. 
+        We aim to make hiring a plumber or electrician as simple as booking a cab.
+      </p>
+    </div>
+
+    <div class="team-section">
+      <h2>Meet Our Team</h2>
+      <div class="team-grid">
+        <div class="team-member">
+          <img src="" alt="1">
+          <h3>1</h3>
+          <p>Founder & CEO</p>
+        </div>
+
+        <div class="team-member">
+          <img src="" alt="2">
+          <h3>2</h3>
+          <p>Co-Founder & Marketing Head</p>
+        </div>
+
+        <div class="team-member">
+          <img src="" alt="3">
+          <h3>3</h3>
+          <p>Tech & Field Operations</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 LocalPro | Empowering Local Workers</p>
+  </footer>
+</body>
+</html>
